@@ -12,7 +12,7 @@ services:
 
   mariadb:
     image: mariadb
-    command: "mysqld --init-file /data/app/init.sql"
+    command: ["mariadbd", "--init-file", "/data/app/init.sql"]
     restart: on-failure:5
     env_file: .env
     volumes:
